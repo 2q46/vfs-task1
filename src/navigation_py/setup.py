@@ -24,7 +24,8 @@ setup(
     },
     entry_points={
         'console_scripts': [
-            "navigation_py = navigation_py.navigation:main"
+            "navigation_py = navigation_py.navigation:main",
+            "navigator = my_solution.navigator:main"
         ],
     },
 )

@@ -1,0 +1,15 @@
+services:
+  ros2:
+    build: .
+    container_name: ros2_humble
+    network_mode: host          
+    ipc: host                   
+    privileged: true            
+    environment:
+      - DISPLAY=${DISPLAY}      
+      - ROS_DOMAIN_ID=0
+    volumes:
+      - ./src:/ros2_ws/src       
+      - /tmp/.X11-unix:/tmp/.X11-unix  
+    stdin_open: true
+    tty: true
