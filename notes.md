@@ -14,3 +14,7 @@ ros2 run my_solution navigator
 
 # enter container new terminal
 docker exec -it <container_name> bash
+
+# find container
+
+docker ps
